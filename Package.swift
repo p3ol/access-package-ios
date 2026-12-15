@@ -11,8 +11,8 @@ let package = Package(
     targets: [
         .binaryTarget(
                     name: "AccessIOS",
-                    url: "https://github.com/p3ol/access-package-ios/releases/download/v2.12.3/AccessIOS.xcframework.zip",
-                    checksum: "fceac9740057dc61788abef943d999bb8de4d77d0d754ad05faedcdf43a6ba93"
+                    url: "https://github.com/p3ol/access-package-ios/releases/download/v2.12.4/AccessIOS.xcframework.zip",
+                    checksum: "60bf36d44e45de65b79859a2c5bade37c8b99a1c41dda502e39b460b4105d496"
                 ),
     ]
 )
